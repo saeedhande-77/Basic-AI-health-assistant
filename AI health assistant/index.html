@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Medication Assistant</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="title">💊 AI Medication Assistant</h1>
+
+<button id="themeBtn" onclick="toggleTheme()" class="theme-btn">
+🌙 Dark Mode
+</button>
+
+<div class="card">
+
+<h2>Add Medication</h2>
+
+<input id="name" placeholder="Medicine Name">
+
+<input id="dose" placeholder="Dose">
+
+<input id="time" type="time">
+
+<button onclick="addMedication()" class="btn blue">
+Add Medication
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Today's Medications</h2>
+
+<div id="medicationList"></div>
+
+</div>
+
+<div class="card">
+
+<h2>Adherence Dashboard</h2>
+
+<div id="adherence" class="dashboard">
+Adherence: 0%
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>AI Insights</h2>
+
+<button onclick="generateInsights()" class="btn green">
+Generate Insights
+</button>
+
+<div id="insights" class="insight-box"></div>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

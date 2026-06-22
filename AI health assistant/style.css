@@ -1,0 +1,105 @@
+:root{
+    --bg:#f4f6fb;
+    --card:#ffffff;
+    --text:#222;
+}
+
+.dark{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#ffffff;
+}
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    transition:0.3s;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+.title{
+    text-align:center;
+    color:#2563eb;
+}
+
+.theme-btn{
+    float:right;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+.card{
+    background:var(--card);
+    padding:20px;
+    margin-top:20px;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.btn{
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+.blue{
+    background:#2563eb;
+}
+
+.green{
+    background:#16a34a;
+}
+
+.red{
+    background:#dc2626;
+}
+
+.gray{
+    background:#64748b;
+}
+
+.med-card{
+    border:1px solid #ddd;
+    padding:15px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+.dashboard{
+    background:#dbeafe;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.insight-box{
+    margin-top:15px;
+    padding:15px;
+    background:#f1f5f9;
+    border-radius:10px;
+    white-space:pre-line;
+}
